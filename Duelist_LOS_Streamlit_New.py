@@ -90,7 +90,6 @@ required_columns = [
     "DownPayment",
     "VehicalModel",
     "VehicleNo",
-    "Obligor",
     "DistrictCode",
     "Email_ID",
     "Blacklist Status"
